@@ -1,0 +1,1670 @@
+{
+ "sample_processes": [
+  {
+   "pid": "P1",
+   "arrival": 0,
+   "burst": 5,
+   "priority": 2,
+   "refs": [
+    1,
+    2,
+    3,
+    1,
+    2
+   ]
+  },
+  {
+   "pid": "P2",
+   "arrival": 1,
+   "burst": 3,
+   "priority": 1,
+   "refs": [
+    4,
+    5,
+    4
+   ]
+  },
+  {
+   "pid": "P3",
+   "arrival": 2,
+   "burst": 8,
+   "priority": 3,
+   "refs": [
+    1,
+    2,
+    6,
+    7,
+    6,
+    1,
+    2,
+    7
+   ]
+  },
+  {
+   "pid": "P4",
+   "arrival": 3,
+   "burst": 6,
+   "priority": 2,
+   "refs": [
+    3,
+    8,
+    3,
+    9,
+    8,
+    3
+   ]
+  }
+ ],
+ "scheduling": {
+  "FCFS": {
+   "timeline": [
+    {
+     "pid": "P1",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "pid": "P2",
+     "start": 5,
+     "end": 8
+    },
+    {
+     "pid": "P3",
+     "start": 8,
+     "end": 16
+    },
+    {
+     "pid": "P4",
+     "start": 16,
+     "end": 22
+    }
+   ],
+   "per_process": [
+    {
+     "pid": "P1",
+     "completion": 5,
+     "turnaround": 5,
+     "waiting": 0,
+     "response": 0
+    },
+    {
+     "pid": "P2",
+     "completion": 8,
+     "turnaround": 7,
+     "waiting": 4,
+     "response": 4
+    },
+    {
+     "pid": "P3",
+     "completion": 16,
+     "turnaround": 14,
+     "waiting": 6,
+     "response": 6
+    },
+    {
+     "pid": "P4",
+     "completion": 22,
+     "turnaround": 19,
+     "waiting": 13,
+     "response": 13
+    }
+   ],
+   "avg_waiting": 5.75,
+   "avg_turnaround": 11.25,
+   "avg_response": 5.75,
+   "throughput": 0.1818,
+   "cpu_utilization": 100.0,
+   "context_switches": 3,
+   "total_time": 22
+  },
+  "SJF": {
+   "timeline": [
+    {
+     "pid": "P1",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "pid": "P2",
+     "start": 5,
+     "end": 8
+    },
+    {
+     "pid": "P4",
+     "start": 8,
+     "end": 14
+    },
+    {
+     "pid": "P3",
+     "start": 14,
+     "end": 22
+    }
+   ],
+   "per_process": [
+    {
+     "pid": "P1",
+     "completion": 5,
+     "turnaround": 5,
+     "waiting": 0,
+     "response": 0
+    },
+    {
+     "pid": "P2",
+     "completion": 8,
+     "turnaround": 7,
+     "waiting": 4,
+     "response": 4
+    },
+    {
+     "pid": "P3",
+     "completion": 22,
+     "turnaround": 20,
+     "waiting": 12,
+     "response": 12
+    },
+    {
+     "pid": "P4",
+     "completion": 14,
+     "turnaround": 11,
+     "waiting": 5,
+     "response": 5
+    }
+   ],
+   "avg_waiting": 5.25,
+   "avg_turnaround": 10.75,
+   "avg_response": 5.25,
+   "throughput": 0.1818,
+   "cpu_utilization": 100.0,
+   "context_switches": 3,
+   "total_time": 22
+  },
+  "PRIORITY": {
+   "timeline": [
+    {
+     "pid": "P1",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "pid": "P2",
+     "start": 5,
+     "end": 8
+    },
+    {
+     "pid": "P4",
+     "start": 8,
+     "end": 14
+    },
+    {
+     "pid": "P3",
+     "start": 14,
+     "end": 22
+    }
+   ],
+   "per_process": [
+    {
+     "pid": "P1",
+     "completion": 5,
+     "turnaround": 5,
+     "waiting": 0,
+     "response": 0
+    },
+    {
+     "pid": "P2",
+     "completion": 8,
+     "turnaround": 7,
+     "waiting": 4,
+     "response": 4
+    },
+    {
+     "pid": "P3",
+     "completion": 22,
+     "turnaround": 20,
+     "waiting": 12,
+     "response": 12
+    },
+    {
+     "pid": "P4",
+     "completion": 14,
+     "turnaround": 11,
+     "waiting": 5,
+     "response": 5
+    }
+   ],
+   "avg_waiting": 5.25,
+   "avg_turnaround": 10.75,
+   "avg_response": 5.25,
+   "throughput": 0.1818,
+   "cpu_utilization": 100.0,
+   "context_switches": 3,
+   "total_time": 22
+  },
+  "RR_q2": {
+   "timeline": [
+    {
+     "pid": "P1",
+     "start": 0,
+     "end": 2
+    },
+    {
+     "pid": "P2",
+     "start": 2,
+     "end": 4
+    },
+    {
+     "pid": "P3",
+     "start": 4,
+     "end": 6
+    },
+    {
+     "pid": "P1",
+     "start": 6,
+     "end": 8
+    },
+    {
+     "pid": "P4",
+     "start": 8,
+     "end": 10
+    },
+    {
+     "pid": "P2",
+     "start": 10,
+     "end": 11
+    },
+    {
+     "pid": "P3",
+     "start": 11,
+     "end": 13
+    },
+    {
+     "pid": "P1",
+     "start": 13,
+     "end": 14
+    },
+    {
+     "pid": "P4",
+     "start": 14,
+     "end": 16
+    },
+    {
+     "pid": "P3",
+     "start": 16,
+     "end": 18
+    },
+    {
+     "pid": "P4",
+     "start": 18,
+     "end": 20
+    },
+    {
+     "pid": "P3",
+     "start": 20,
+     "end": 22
+    }
+   ],
+   "per_process": [
+    {
+     "pid": "P1",
+     "completion": 14,
+     "turnaround": 14,
+     "waiting": 9,
+     "response": 0
+    },
+    {
+     "pid": "P2",
+     "completion": 11,
+     "turnaround": 10,
+     "waiting": 7,
+     "response": 1
+    },
+    {
+     "pid": "P3",
+     "completion": 22,
+     "turnaround": 20,
+     "waiting": 12,
+     "response": 2
+    },
+    {
+     "pid": "P4",
+     "completion": 20,
+     "turnaround": 17,
+     "waiting": 11,
+     "response": 5
+    }
+   ],
+   "avg_waiting": 9.75,
+   "avg_turnaround": 15.25,
+   "avg_response": 2.0,
+   "throughput": 0.1818,
+   "cpu_utilization": 100.0,
+   "context_switches": 11,
+   "total_time": 22
+  },
+  "RR_q3": {
+   "timeline": [
+    {
+     "pid": "P1",
+     "start": 0,
+     "end": 3
+    },
+    {
+     "pid": "P2",
+     "start": 3,
+     "end": 6
+    },
+    {
+     "pid": "P3",
+     "start": 6,
+     "end": 9
+    },
+    {
+     "pid": "P4",
+     "start": 9,
+     "end": 12
+    },
+    {
+     "pid": "P1",
+     "start": 12,
+     "end": 14
+    },
+    {
+     "pid": "P3",
+     "start": 14,
+     "end": 17
+    },
+    {
+     "pid": "P4",
+     "start": 17,
+     "end": 20
+    },
+    {
+     "pid": "P3",
+     "start": 20,
+     "end": 22
+    }
+   ],
+   "per_process": [
+    {
+     "pid": "P1",
+     "completion": 14,
+     "turnaround": 14,
+     "waiting": 9,
+     "response": 0
+    },
+    {
+     "pid": "P2",
+     "completion": 6,
+     "turnaround": 5,
+     "waiting": 2,
+     "response": 2
+    },
+    {
+     "pid": "P3",
+     "completion": 22,
+     "turnaround": 20,
+     "waiting": 12,
+     "response": 4
+    },
+    {
+     "pid": "P4",
+     "completion": 20,
+     "turnaround": 17,
+     "waiting": 11,
+     "response": 6
+    }
+   ],
+   "avg_waiting": 8.5,
+   "avg_turnaround": 14.0,
+   "avg_response": 3.0,
+   "throughput": 0.1818,
+   "cpu_utilization": 100.0,
+   "context_switches": 7,
+   "total_time": 22
+  },
+  "IDLE_GAP_FCFS": {
+   "timeline": [
+    {
+     "pid": "A",
+     "start": 0,
+     "end": 2
+    },
+    {
+     "pid": "IDLE",
+     "start": 2,
+     "end": 5
+    },
+    {
+     "pid": "B",
+     "start": 5,
+     "end": 8
+    }
+   ],
+   "per_process": [
+    {
+     "pid": "A",
+     "completion": 2,
+     "turnaround": 2,
+     "waiting": 0,
+     "response": 0
+    },
+    {
+     "pid": "B",
+     "completion": 8,
+     "turnaround": 3,
+     "waiting": 0,
+     "response": 0
+    }
+   ],
+   "avg_waiting": 0.0,
+   "avg_turnaround": 2.5,
+   "avg_response": 0.0,
+   "throughput": 0.25,
+   "cpu_utilization": 62.5,
+   "context_switches": 1,
+   "total_time": 8
+  },
+  "IDLE_GAP_RR_q2": {
+   "timeline": [
+    {
+     "pid": "A",
+     "start": 0,
+     "end": 2
+    },
+    {
+     "pid": "IDLE",
+     "start": 2,
+     "end": 5
+    },
+    {
+     "pid": "B",
+     "start": 5,
+     "end": 8
+    }
+   ],
+   "per_process": [
+    {
+     "pid": "A",
+     "completion": 2,
+     "turnaround": 2,
+     "waiting": 0,
+     "response": 0
+    },
+    {
+     "pid": "B",
+     "completion": 8,
+     "turnaround": 3,
+     "waiting": 0,
+     "response": 0
+    }
+   ],
+   "avg_waiting": 0.0,
+   "avg_turnaround": 2.5,
+   "avg_response": 0.0,
+   "throughput": 0.25,
+   "cpu_utilization": 62.5,
+   "context_switches": 1,
+   "total_time": 8
+  },
+  "SINGLE_FCFS": {
+   "timeline": [
+    {
+     "pid": "A",
+     "start": 0,
+     "end": 4
+    }
+   ],
+   "per_process": [
+    {
+     "pid": "A",
+     "completion": 4,
+     "turnaround": 4,
+     "waiting": 0,
+     "response": 0
+    }
+   ],
+   "avg_waiting": 0.0,
+   "avg_turnaround": 4.0,
+   "avg_response": 0.0,
+   "throughput": 0.25,
+   "cpu_utilization": 100.0,
+   "context_switches": 0,
+   "total_time": 4
+  },
+  "SINGLE_RR_q1": {
+   "timeline": [
+    {
+     "pid": "A",
+     "start": 0,
+     "end": 4
+    }
+   ],
+   "per_process": [
+    {
+     "pid": "A",
+     "completion": 4,
+     "turnaround": 4,
+     "waiting": 0,
+     "response": 0
+    }
+   ],
+   "avg_waiting": 0.0,
+   "avg_turnaround": 4.0,
+   "avg_response": 0.0,
+   "throughput": 0.25,
+   "cpu_utilization": 100.0,
+   "context_switches": 0,
+   "total_time": 4
+  },
+  "TIE_SJF": {
+   "timeline": [
+    {
+     "pid": "A",
+     "start": 0,
+     "end": 3
+    },
+    {
+     "pid": "B",
+     "start": 3,
+     "end": 6
+    },
+    {
+     "pid": "C",
+     "start": 6,
+     "end": 9
+    }
+   ],
+   "per_process": [
+    {
+     "pid": "A",
+     "completion": 3,
+     "turnaround": 3,
+     "waiting": 0,
+     "response": 0
+    },
+    {
+     "pid": "B",
+     "completion": 6,
+     "turnaround": 6,
+     "waiting": 3,
+     "response": 3
+    },
+    {
+     "pid": "C",
+     "completion": 9,
+     "turnaround": 9,
+     "waiting": 6,
+     "response": 6
+    }
+   ],
+   "avg_waiting": 3.0,
+   "avg_turnaround": 6.0,
+   "avg_response": 3.0,
+   "throughput": 0.3333,
+   "cpu_utilization": 100.0,
+   "context_switches": 2,
+   "total_time": 9
+  },
+  "TIE_PRIORITY": {
+   "timeline": [
+    {
+     "pid": "A",
+     "start": 0,
+     "end": 3
+    },
+    {
+     "pid": "B",
+     "start": 3,
+     "end": 6
+    },
+    {
+     "pid": "C",
+     "start": 6,
+     "end": 9
+    }
+   ],
+   "per_process": [
+    {
+     "pid": "A",
+     "completion": 3,
+     "turnaround": 3,
+     "waiting": 0,
+     "response": 0
+    },
+    {
+     "pid": "B",
+     "completion": 6,
+     "turnaround": 6,
+     "waiting": 3,
+     "response": 3
+    },
+    {
+     "pid": "C",
+     "completion": 9,
+     "turnaround": 9,
+     "waiting": 6,
+     "response": 6
+    }
+   ],
+   "avg_waiting": 3.0,
+   "avg_turnaround": 6.0,
+   "avg_response": 3.0,
+   "throughput": 0.3333,
+   "cpu_utilization": 100.0,
+   "context_switches": 2,
+   "total_time": 9
+  },
+  "RR_CONVENTION_q2": {
+   "timeline": [
+    {
+     "pid": "A",
+     "start": 0,
+     "end": 2
+    },
+    {
+     "pid": "B",
+     "start": 2,
+     "end": 4
+    },
+    {
+     "pid": "A",
+     "start": 4,
+     "end": 6
+    },
+    {
+     "pid": "C",
+     "start": 6,
+     "end": 7
+    }
+   ],
+   "per_process": [
+    {
+     "pid": "A",
+     "completion": 6,
+     "turnaround": 6,
+     "waiting": 2,
+     "response": 0
+    },
+    {
+     "pid": "B",
+     "completion": 4,
+     "turnaround": 2,
+     "waiting": 0,
+     "response": 0
+    },
+    {
+     "pid": "C",
+     "completion": 7,
+     "turnaround": 4,
+     "waiting": 3,
+     "response": 3
+    }
+   ],
+   "avg_waiting": 1.6667,
+   "avg_turnaround": 4.0,
+   "avg_response": 1.0,
+   "throughput": 0.4286,
+   "cpu_utilization": 100.0,
+   "context_switches": 3,
+   "total_time": 7
+  }
+ },
+ "paging": {
+  "classic20_f3": {
+   "refs": [
+    7,
+    0,
+    1,
+    2,
+    0,
+    3,
+    0,
+    4,
+    2,
+    3,
+    0,
+    3,
+    2,
+    1,
+    2,
+    0,
+    1,
+    7,
+    0,
+    1
+   ],
+   "frames": 3,
+   "FIFO": {
+    "faults": 15,
+    "hits": 5,
+    "hit_ratio": 0.25,
+    "fault_ratio": 0.75,
+    "steps": [
+     {
+      "ref": 7,
+      "frames": [
+       7,
+       null,
+       null
+      ],
+      "fault": true,
+      "slot": 0,
+      "victim": null
+     },
+     {
+      "ref": 0,
+      "frames": [
+       7,
+       0,
+       null
+      ],
+      "fault": true,
+      "slot": 1,
+      "victim": null
+     },
+     {
+      "ref": 1,
+      "frames": [
+       7,
+       0,
+       1
+      ],
+      "fault": true,
+      "slot": 2,
+      "victim": null
+     },
+     {
+      "ref": 2,
+      "frames": [
+       2,
+       0,
+       1
+      ],
+      "fault": true,
+      "slot": 0,
+      "victim": 7
+     },
+     {
+      "ref": 0,
+      "frames": [
+       2,
+       0,
+       1
+      ],
+      "fault": false,
+      "slot": null,
+      "victim": null
+     },
+     {
+      "ref": 3,
+      "frames": [
+       2,
+       3,
+       1
+      ],
+      "fault": true,
+      "slot": 1,
+      "victim": 0
+     },
+     {
+      "ref": 0,
+      "frames": [
+       2,
+       3,
+       0
+      ],
+      "fault": true,
+      "slot": 2,
+      "victim": 1
+     },
+     {
+      "ref": 4,
+      "frames": [
+       4,
+       3,
+       0
+      ],
+      "fault": true,
+      "slot": 0,
+      "victim": 2
+     },
+     {
+      "ref": 2,
+      "frames": [
+       4,
+       2,
+       0
+      ],
+      "fault": true,
+      "slot": 1,
+      "victim": 3
+     },
+     {
+      "ref": 3,
+      "frames": [
+       4,
+       2,
+       3
+      ],
+      "fault": true,
+      "slot": 2,
+      "victim": 0
+     },
+     {
+      "ref": 0,
+      "frames": [
+       0,
+       2,
+       3
+      ],
+      "fault": true,
+      "slot": 0,
+      "victim": 4
+     },
+     {
+      "ref": 3,
+      "frames": [
+       0,
+       2,
+       3
+      ],
+      "fault": false,
+      "slot": null,
+      "victim": null
+     },
+     {
+      "ref": 2,
+      "frames": [
+       0,
+       2,
+       3
+      ],
+      "fault": false,
+      "slot": null,
+      "victim": null
+     },
+     {
+      "ref": 1,
+      "frames": [
+       0,
+       1,
+       3
+      ],
+      "fault": true,
+      "slot": 1,
+      "victim": 2
+     },
+     {
+      "ref": 2,
+      "frames": [
+       0,
+       1,
+       2
+      ],
+      "fault": true,
+      "slot": 2,
+      "victim": 3
+     },
+     {
+      "ref": 0,
+      "frames": [
+       0,
+       1,
+       2
+      ],
+      "fault": false,
+      "slot": null,
+      "victim": null
+     },
+     {
+      "ref": 1,
+      "frames": [
+       0,
+       1,
+       2
+      ],
+      "fault": false,
+      "slot": null,
+      "victim": null
+     },
+     {
+      "ref": 7,
+      "frames": [
+       7,
+       1,
+       2
+      ],
+      "fault": true,
+      "slot": 0,
+      "victim": 0
+     },
+     {
+      "ref": 0,
+      "frames": [
+       7,
+       0,
+       2
+      ],
+      "fault": true,
+      "slot": 1,
+      "victim": 1
+     },
+     {
+      "ref": 1,
+      "frames": [
+       7,
+       0,
+       1
+      ],
+      "fault": true,
+      "slot": 2,
+      "victim": 2
+     }
+    ]
+   },
+   "LRU": {
+    "faults": 12,
+    "hits": 8,
+    "hit_ratio": 0.4,
+    "fault_ratio": 0.6
+   },
+   "Optimal": {
+    "faults": 9,
+    "hits": 11,
+    "hit_ratio": 0.55,
+    "fault_ratio": 0.45
+   }
+  },
+  "short10_f3": {
+   "refs": [
+    7,
+    0,
+    1,
+    2,
+    0,
+    3,
+    0,
+    4,
+    2,
+    3
+   ],
+   "frames": 3,
+   "FIFO": {
+    "faults": 9,
+    "hits": 1,
+    "hit_ratio": 0.1,
+    "fault_ratio": 0.9
+   },
+   "LRU": {
+    "faults": 8,
+    "hits": 2,
+    "hit_ratio": 0.2,
+    "fault_ratio": 0.8
+   },
+   "Optimal": {
+    "faults": 6,
+    "hits": 4,
+    "hit_ratio": 0.4,
+    "fault_ratio": 0.6,
+    "steps": [
+     {
+      "ref": 7,
+      "frames": [
+       7,
+       null,
+       null
+      ],
+      "fault": true,
+      "slot": 0,
+      "victim": null
+     },
+     {
+      "ref": 0,
+      "frames": [
+       7,
+       0,
+       null
+      ],
+      "fault": true,
+      "slot": 1,
+      "victim": null
+     },
+     {
+      "ref": 1,
+      "frames": [
+       7,
+       0,
+       1
+      ],
+      "fault": true,
+      "slot": 2,
+      "victim": null
+     },
+     {
+      "ref": 2,
+      "frames": [
+       2,
+       0,
+       1
+      ],
+      "fault": true,
+      "slot": 0,
+      "victim": 7
+     },
+     {
+      "ref": 0,
+      "frames": [
+       2,
+       0,
+       1
+      ],
+      "fault": false,
+      "slot": null,
+      "victim": null
+     },
+     {
+      "ref": 3,
+      "frames": [
+       2,
+       0,
+       3
+      ],
+      "fault": true,
+      "slot": 2,
+      "victim": 1
+     },
+     {
+      "ref": 0,
+      "frames": [
+       2,
+       0,
+       3
+      ],
+      "fault": false,
+      "slot": null,
+      "victim": null
+     },
+     {
+      "ref": 4,
+      "frames": [
+       2,
+       4,
+       3
+      ],
+      "fault": true,
+      "slot": 1,
+      "victim": 0
+     },
+     {
+      "ref": 2,
+      "frames": [
+       2,
+       4,
+       3
+      ],
+      "fault": false,
+      "slot": null,
+      "victim": null
+     },
+     {
+      "ref": 3,
+      "frames": [
+       2,
+       4,
+       3
+      ],
+      "fault": false,
+      "slot": null,
+      "victim": null
+     }
+    ]
+   }
+  },
+  "belady_f3": {
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    1,
+    2,
+    5,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "frames": 3,
+   "FIFO": {
+    "faults": 9,
+    "hits": 3,
+    "hit_ratio": 0.25,
+    "fault_ratio": 0.75
+   },
+   "LRU": {
+    "faults": 10,
+    "hits": 2,
+    "hit_ratio": 0.1667,
+    "fault_ratio": 0.8333
+   },
+   "Optimal": {
+    "faults": 7,
+    "hits": 5,
+    "hit_ratio": 0.4167,
+    "fault_ratio": 0.5833
+   }
+  },
+  "belady_f4": {
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    1,
+    2,
+    5,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "frames": 4,
+   "FIFO": {
+    "faults": 10,
+    "hits": 2,
+    "hit_ratio": 0.1667,
+    "fault_ratio": 0.8333
+   },
+   "LRU": {
+    "faults": 8,
+    "hits": 4,
+    "hit_ratio": 0.3333,
+    "fault_ratio": 0.6667
+   },
+   "Optimal": {
+    "faults": 6,
+    "hits": 6,
+    "hit_ratio": 0.5,
+    "fault_ratio": 0.5
+   }
+  },
+  "short10_f1": {
+   "refs": [
+    7,
+    0,
+    1,
+    2,
+    0,
+    3,
+    0,
+    4,
+    2,
+    3
+   ],
+   "frames": 1,
+   "FIFO": {
+    "faults": 10,
+    "hits": 0,
+    "hit_ratio": 0.0,
+    "fault_ratio": 1.0
+   },
+   "LRU": {
+    "faults": 10,
+    "hits": 0,
+    "hit_ratio": 0.0,
+    "fault_ratio": 1.0
+   },
+   "Optimal": {
+    "faults": 10,
+    "hits": 0,
+    "hit_ratio": 0.0,
+    "fault_ratio": 1.0
+   }
+  },
+  "short10_f5": {
+   "refs": [
+    7,
+    0,
+    1,
+    2,
+    0,
+    3,
+    0,
+    4,
+    2,
+    3
+   ],
+   "frames": 5,
+   "FIFO": {
+    "faults": 6,
+    "hits": 4,
+    "hit_ratio": 0.4,
+    "fault_ratio": 0.6
+   },
+   "LRU": {
+    "faults": 6,
+    "hits": 4,
+    "hit_ratio": 0.4,
+    "fault_ratio": 0.6
+   },
+   "Optimal": {
+    "faults": 6,
+    "hits": 4,
+    "hit_ratio": 0.4,
+    "fault_ratio": 0.6
+   }
+  }
+ },
+ "thrashing_sweep_classic20": {
+  "FIFO": {
+   "1": 20,
+   "2": 15,
+   "3": 15,
+   "4": 10,
+   "5": 9,
+   "6": 6,
+   "7": 6
+  },
+  "LRU": {
+   "1": 20,
+   "2": 17,
+   "3": 12,
+   "4": 8,
+   "5": 7,
+   "6": 6,
+   "7": 6
+  },
+  "Optimal": {
+   "1": 20,
+   "2": 13,
+   "3": 9,
+   "4": 8,
+   "5": 7,
+   "6": 6,
+   "7": 6
+  }
+ },
+ "integrated": {
+  "FCFS_q2_global_F6": {
+   "stream": [
+    "P1:1",
+    "P1:2",
+    "P1:3",
+    "P1:1",
+    "P1:2",
+    "P2:4",
+    "P2:5",
+    "P2:4",
+    "P3:1",
+    "P3:2",
+    "P3:6",
+    "P3:7",
+    "P3:6",
+    "P3:1",
+    "P3:2",
+    "P3:7",
+    "P4:3",
+    "P4:8",
+    "P4:3",
+    "P4:9",
+    "P4:8",
+    "P4:3"
+   ],
+   "memory": {
+    "FIFO": {
+     "total_faults": 12,
+     "total_refs": 22,
+     "per_process": {
+      "P1": {
+       "refs": 5,
+       "faults": 3
+      },
+      "P2": {
+       "refs": 3,
+       "faults": 2
+      },
+      "P3": {
+       "refs": 8,
+       "faults": 4
+      },
+      "P4": {
+       "refs": 6,
+       "faults": 3
+      }
+     }
+    },
+    "LRU": {
+     "total_faults": 12,
+     "total_refs": 22,
+     "per_process": {
+      "P1": {
+       "refs": 5,
+       "faults": 3
+      },
+      "P2": {
+       "refs": 3,
+       "faults": 2
+      },
+      "P3": {
+       "refs": 8,
+       "faults": 4
+      },
+      "P4": {
+       "refs": 6,
+       "faults": 3
+      }
+     }
+    },
+    "Optimal": {
+     "total_faults": 12,
+     "total_refs": 22,
+     "per_process": {
+      "P1": {
+       "refs": 5,
+       "faults": 3
+      },
+      "P2": {
+       "refs": 3,
+       "faults": 2
+      },
+      "P3": {
+       "refs": 8,
+       "faults": 4
+      },
+      "P4": {
+       "refs": 6,
+       "faults": 3
+      }
+     }
+    }
+   },
+   "stream_len": 22
+  },
+  "RR_q2_global_F6": {
+   "stream": [
+    "P1:1",
+    "P1:2",
+    "P2:4",
+    "P2:5",
+    "P3:1",
+    "P3:2",
+    "P1:3",
+    "P1:1",
+    "P4:3",
+    "P4:8",
+    "P2:4",
+    "P3:6",
+    "P3:7",
+    "P1:2",
+    "P4:3",
+    "P4:9",
+    "P3:6",
+    "P3:1",
+    "P4:8",
+    "P4:3",
+    "P3:2",
+    "P3:7"
+   ],
+   "memory": {
+    "FIFO": {
+     "total_faults": 20,
+     "total_refs": 22,
+     "per_process": {
+      "P1": {
+       "refs": 5,
+       "faults": 5
+      },
+      "P2": {
+       "refs": 3,
+       "faults": 3
+      },
+      "P3": {
+       "refs": 8,
+       "faults": 7
+      },
+      "P4": {
+       "refs": 6,
+       "faults": 5
+      }
+     }
+    },
+    "LRU": {
+     "total_faults": 19,
+     "total_refs": 22,
+     "per_process": {
+      "P1": {
+       "refs": 5,
+       "faults": 5
+      },
+      "P2": {
+       "refs": 3,
+       "faults": 3
+      },
+      "P3": {
+       "refs": 8,
+       "faults": 7
+      },
+      "P4": {
+       "refs": 6,
+       "faults": 4
+      }
+     }
+    },
+    "Optimal": {
+     "total_faults": 13,
+     "total_refs": 22,
+     "per_process": {
+      "P1": {
+       "refs": 5,
+       "faults": 3
+      },
+      "P2": {
+       "refs": 3,
+       "faults": 2
+      },
+      "P3": {
+       "refs": 8,
+       "faults": 5
+      },
+      "P4": {
+       "refs": 6,
+       "faults": 3
+      }
+     }
+    }
+   },
+   "stream_len": 22
+  },
+  "FCFS_q2_local_F8": {
+   "stream": [
+    "P1:1",
+    "P1:2",
+    "P1:3",
+    "P1:1",
+    "P1:2",
+    "P2:4",
+    "P2:5",
+    "P2:4",
+    "P3:1",
+    "P3:2",
+    "P3:6",
+    "P3:7",
+    "P3:6",
+    "P3:1",
+    "P3:2",
+    "P3:7",
+    "P4:3",
+    "P4:8",
+    "P4:3",
+    "P4:9",
+    "P4:8",
+    "P4:3"
+   ],
+   "memory": {
+    "FIFO": {
+     "total_faults": 18,
+     "total_refs": 22,
+     "per_process": {
+      "P1": {
+       "refs": 5,
+       "faults": 5
+      },
+      "P2": {
+       "refs": 3,
+       "faults": 2
+      },
+      "P3": {
+       "refs": 8,
+       "faults": 7
+      },
+      "P4": {
+       "refs": 6,
+       "faults": 4
+      }
+     }
+    },
+    "LRU": {
+     "total_faults": 19,
+     "total_refs": 22,
+     "per_process": {
+      "P1": {
+       "refs": 5,
+       "faults": 5
+      },
+      "P2": {
+       "refs": 3,
+       "faults": 2
+      },
+      "P3": {
+       "refs": 8,
+       "faults": 7
+      },
+      "P4": {
+       "refs": 6,
+       "faults": 5
+      }
+     }
+    },
+    "Optimal": {
+     "total_faults": 16,
+     "total_refs": 22,
+     "per_process": {
+      "P1": {
+       "refs": 5,
+       "faults": 4
+      },
+      "P2": {
+       "refs": 3,
+       "faults": 2
+      },
+      "P3": {
+       "refs": 8,
+       "faults": 6
+      },
+      "P4": {
+       "refs": 6,
+       "faults": 4
+      }
+     }
+    }
+   },
+   "stream_len": 22
+  },
+  "RR_q2_local_F8": {
+   "stream": [
+    "P1:1",
+    "P1:2",
+    "P2:4",
+    "P2:5",
+    "P3:1",
+    "P3:2",
+    "P1:3",
+    "P1:1",
+    "P4:3",
+    "P4:8",
+    "P2:4",
+    "P3:6",
+    "P3:7",
+    "P1:2",
+    "P4:3",
+    "P4:9",
+    "P3:6",
+    "P3:1",
+    "P4:8",
+    "P4:3",
+    "P3:2",
+    "P3:7"
+   ],
+   "memory": {
+    "FIFO": {
+     "total_faults": 18,
+     "total_refs": 22,
+     "per_process": {
+      "P1": {
+       "refs": 5,
+       "faults": 5
+      },
+      "P2": {
+       "refs": 3,
+       "faults": 2
+      },
+      "P3": {
+       "refs": 8,
+       "faults": 7
+      },
+      "P4": {
+       "refs": 6,
+       "faults": 4
+      }
+     }
+    },
+    "LRU": {
+     "total_faults": 19,
+     "total_refs": 22,
+     "per_process": {
+      "P1": {
+       "refs": 5,
+       "faults": 5
+      },
+      "P2": {
+       "refs": 3,
+       "faults": 2
+      },
+      "P3": {
+       "refs": 8,
+       "faults": 7
+      },
+      "P4": {
+       "refs": 6,
+       "faults": 5
+      }
+     }
+    },
+    "Optimal": {
+     "total_faults": 16,
+     "total_refs": 22,
+     "per_process": {
+      "P1": {
+       "refs": 5,
+       "faults": 4
+      },
+      "P2": {
+       "refs": 3,
+       "faults": 2
+      },
+      "P3": {
+       "refs": 8,
+       "faults": 6
+      },
+      "P4": {
+       "refs": 6,
+       "faults": 4
+      }
+     }
+    }
+   },
+   "stream_len": 22
+  }
+ }
+}

@@ -1,0 +1,29 @@
+[project]
+name = "os-simlab"
+version = "1.0.0"
+description = "Integrated CPU scheduling and virtual memory simulator for an OS capstone"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.35",
+    "plotly>=5.20",
+    "pandas>=2.0",
+]
+
+[project.scripts]
+ossim = "ossim.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+# The frozen contract in doc 04 uses Optional[...], and the CLI intentionally
+# catches unexpected exceptions. Pin the classic rule set for this course repo.
+select = ["E", "F", "I"]
+
+[tool.coverage.run]
+source = ["ossim"]
